@@ -1,0 +1,77 @@
+body{
+  margin:0;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  background-color: rgb(234, 190, 235);
+  color:aliceblue
+  line_height:1.6;
+
+}
+
+
+.hero{
+  position: relative;
+  height: 100%;
+  background:
+  url('https://upload.wikimedia.org/wikipedia/en/e/e4/James_Bond_gun_barrel.jpg') center/cover no-repeat;
+  
+  display:flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.overlay{
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(red, green, blue, alpha);
+
+}
+.hero-content{
+  position: relative;
+  color:azure ;
+}
+.hero h1{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 20px;
+  margin-bottom: 0.5;
+}
+.hero p{
+  font-style: italic;
+  font-size: 15px;
+}
+main{
+  padding: 10% 20%;
+}
+h2{
+  color:rgba(255, 255, 0, 0.383)
+  
+  font-family:Tahoma,serif;
+  text-transform:uppercase;
+  border-bottom:2px solid;
+  display:in-line-block;
+  margin-bottom:1px
+}
+
+.bio.movies.style{
+  margin-bottom: 3px;
+}
+ul{
+  list-style-type: square;
+  padding-left: 1.5;
+
+}
+footer{
+  background-color: black;
+color: grey;
+text-align: center;
+padding: 1 0;
+font-size: 15px;
+border-top: 1px solid grey;
+
+
+}
+
+
